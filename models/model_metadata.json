@@ -1,0 +1,41 @@
+{
+  "model": "Logistic Regression",
+  "threshold": 0.5,
+  "features": [
+    "num__tenure_months",
+    "num__monthly_charges",
+    "num__total_charges",
+    "num__num_addon_services",
+    "ord__contract_type",
+    "cat__internet_service_Fiber optic",
+    "cat__internet_service_No",
+    "cat__payment_method_Credit card (automatic)",
+    "cat__payment_method_Electronic check",
+    "cat__payment_method_Mailed check",
+    "bin__senior_citizen",
+    "bin__partner",
+    "bin__dependents",
+    "bin__multiple_lines",
+    "bin__online_security",
+    "bin__online_backup",
+    "bin__device_protection",
+    "bin__streaming_tv",
+    "bin__streaming_movies",
+    "bin__tech_support",
+    "bin__paperless_billing",
+    "bin__auto_pay",
+    "bin__has_protection"
+  ],
+  "metrics_test": {
+    "Accuracy": 0.744,
+    "Precision": 0.512,
+    "Recall": 0.789,
+    "F1": 0.621,
+    "ROC-AUC (test)": 0.843
+  },
+  "train_shape": [
+    5634,
+    23
+  ],
+  "random_state": 42
+}
